@@ -7,8 +7,8 @@
 - Баг c зактытием БД во время выбора контакта в ВКонтакте. (СМС, Whatsapp, е-почта работают без ошибки).
 
 - Добавить в build.gradle: https://developer.android.com/studio/build/shrink-code.html :
+...
 android {
-    ...
     buildTypes {
         release {
             shrinkResources true

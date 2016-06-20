@@ -12,6 +12,7 @@
 if(taskCanceler != null && taskCancelerHandler != null) {
      taskCancelerHandler.removeCallbacks(taskCanceler);
 }
+- Добавить во все важные методы логирование ("start", "successfully done")
 
 
 ((*Подготовка к выпуску:*))

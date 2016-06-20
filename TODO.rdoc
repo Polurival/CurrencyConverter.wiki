@@ -6,6 +6,11 @@
 
 - Баг c зактытием БД во время выбора контакта в ВКонтакте. (СМС, Whatsapp, е-почта работают без ошибки).
 
+- Добавить буквенные символы для тех валют, для которых они есть ($ и т.д.)
+
+
+((*Подготовка к выпуску:*))
+
 - Добавить в build.gradle: https://developer.android.com/studio/build/shrink-code.html :
 android {
     buildTypes {
@@ -22,4 +27,5 @@ android {
 https://developer.android.com/guide/topics/manifest/supports-screens-element.html
 
 - Заменить заголовок меню "Отправить" на "Поделиться"
+- Сделать 3 скриншота - MainActivity, CurrencySwitchingActivity и DataSourceActivity с CustomRateFragment
 

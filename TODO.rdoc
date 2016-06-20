@@ -32,7 +32,6 @@ android {
 - Посмотреть как выглядит приложение на самом маленьком и самом большом экранах в эмуляторе. Возможно добавить ограничение на размер экрана: https://developer.android.com/guide/practices/screens_support.html
 https://developer.android.com/guide/topics/manifest/supports-screens-element.html
 
-- Заменить заголовок меню "Отправить" на "Поделиться"
 - Сделать 3 скриншота - MainActivity, CurrencySwitchingActivity и DataSourceActivity с CustomRateFragment
 размер 1024х500 pixels, 24-разрядный формат PNG
 

@@ -32,4 +32,5 @@ https://developer.android.com/guide/topics/manifest/supports-screens-element.htm
 - Сделать 3 скриншота - MainActivity, CurrencySwitchingActivity и DataSourceActivity с CustomRateFragment
 
 - Добавить версию приложения по аналогии с http://stackoverflow.com/a/28992851
+- Подписать приложение https://developer.android.com/studio/publish/app-signing.html
 

@@ -8,7 +8,6 @@
 
 - Добавить в build.gradle: https://developer.android.com/studio/build/shrink-code.html :
 android {
-    ...
     buildTypes {
         release {
             shrinkResources true
@@ -19,4 +18,6 @@ android {
     }
 }
 
+- Посмотреть как выглядит приложение на самом маленьком и самом большом экранах в эмуляторе. Возможно добавить ограничение на размер экрана: https://developer.android.com/guide/practices/screens_support.html
+https://developer.android.com/guide/topics/manifest/supports-screens-element.html
 

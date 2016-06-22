@@ -8,35 +8,13 @@
 
 - Баг c зактытием БД во время выбора контакта в ВКонтакте. (СМС, Whatsapp, е-почта работают без ошибки).
 
-- Добавить буквенные символы для тех валют, для которых они есть ($ и т.д.)
-- В MainActivity добавить onPause() c cancelAsyncTask(); (и возможно stopRefresh();)
-- Понять почему не работает TaskCanceler. Попробовать разместить taskCancelerHandler.postDelayed(taskCanceler, 15 * 1000); до rateUpdater.execute(); Попробовать вместо taskCancelerHandler = new Handler(Looper.getMainLooper()); сделать taskCancelerHandler = new Handler(); Подкорректировать cancelAsyncTask() - сделать переменную метода AsyncTask rateUpdater и заменить AsyncTask.Status.PENDING на AsyncTask.Status.RUNNING и добавить 
-if(taskCanceler != null && taskCancelerHandler != null) {
-     taskCancelerHandler.removeCallbacks(taskCanceler);
-}
 - Добавить во все важные методы логирование ("start", "successfully done")
 
 
 ((*Подготовка к выпуску:*))
 
-- Добавить в build.gradle: https://developer.android.com/studio/build/shrink-code.html :
-android {
-    buildTypes {
-        release {
-            shrinkResources true
-            minifyEnabled true
-            proguardFiles getDefaultProguardFile('proguard-android.txt'),
-                    'proguard-rules.pro'
-        }
-    }
-}
-
-- Посмотреть как выглядит приложение на самом маленьком и самом большом экранах в эмуляторе. Возможно добавить ограничение на размер экрана: https://developer.android.com/guide/practices/screens_support.html
-https://developer.android.com/guide/topics/manifest/supports-screens-element.html
-
 - Сделать 3 скриншота - MainActivity, CurrencySwitchingActivity и DataSourceActivity с CustomRateFragment
 размер 1024х500 pixels, 24-разрядный формат PNG
-- Сделать иконки золота, серебра, меди, палладия и платины
 
 - Добавить версию приложения по аналогии с http://stackoverflow.com/a/28992851
 - Подписать приложение https://developer.android.com/studio/publish/app-signing.html

@@ -10,8 +10,7 @@
 
 ((*Подготовка к выпуску:*))
 
-- Сделать 3 скриншота - MainActivity, CurrencySwitchingActivity и DataSourceActivity с CustomRateFragment
-размер 1024х500 pixels, 24-разрядный формат PNG
+Сделать логотип - размер 1024х500 pixels, 24-разрядный формат PNG. Источник - снимок экрана эмулятора
 - Поменять иконку приложения
 
 - Настроить

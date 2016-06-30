@@ -11,4 +11,4 @@
 
 - Поменять белорусский рубль c BYR на BYN
 
-- Добавить TextView "Отключить автоматическое обновление" + CheckBox в DataSourceActivity
+- Добавить TextView "Отключить автоматическое обновление" (tvTurnAutoUpdate) + CheckBox (cbTurnAutoUpdate) в DataSourceActivity. Сохрянять значение CheckBox в SharedPreferences (savedTurnAutoUpdateCondition)

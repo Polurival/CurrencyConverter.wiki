@@ -7,4 +7,3 @@
 
 ((*Подготовка к обновлению 1.3:*))
 
-вернуть обновление бд с методом db.update(..) только в WHERE вставить SELECT _id FROM TABLE_NAME WHERE CHAR_CODE = ?

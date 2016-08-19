@@ -1,5 +1,6 @@
 В следующем релизе:
-Добиться метода notifyDataSetChanged у CursorAdapter
+- Вызывать notifyDataSetChanged() у CursorAdapter (пример - страница 295 книги "Android. Программирование для профессионалов")
+- Добавить индекс для столбца CHARCODE
 
 
 Баг:

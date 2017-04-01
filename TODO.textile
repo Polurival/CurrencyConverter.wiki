@@ -1,4 +1,5 @@
 *Что можно сделать:*
+- добавить поддержку aspectRatio 2.1 https://android-developers.googleblog.com/2017/03/update-your-app-to-take-advantage-of.html
 - Добавить библиотеку Stetho для анализа сетевых запросов и ответов и просмотра БД.
 
 *Замечания пользователей:*

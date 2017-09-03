@@ -6,6 +6,7 @@
 добавить поддержку криптовалют,
 Биткоин - https://blockchain.info/ru/api
 Все криптовалюты - https://coinmarketcap.com/api/
+Yahoo bitcoin - https://query.yahooapis.com/v1/public/yql?q=select%20*%20from%20yahoo.finance.xchange%20where%20pair%20in%20(%22USDBTC%22)&format=json&env=store://datatables.org/alltableswithkeys
 
 *Замечания пользователей:*
 -  Без даты Невозможно узнать курс на определённую дату
